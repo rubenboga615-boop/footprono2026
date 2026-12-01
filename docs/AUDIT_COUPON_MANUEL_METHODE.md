@@ -29,6 +29,7 @@ Outil : `docs/outils-testeur/coupon-manuel.mjs` (lecture seule de l'API publique
 |---|---|---|---|---|---|---|
 | 24/11 | n° 133 | Bolton – West Brom double chance 12 @1,26 · Radnicki Niš – Železničar Pančevo 12 @1,30 · Burnley – Birmingham 12 @1,27 | 2,08 | 40 % | 2 000 F | **gagné** (+2 160 F) · clôtures 1,26 / 1,29 / 1,28 : 1 égale, 1 battue, 1 moins bonne |
 | 25 → 30/11 | — | pas de coupon (séance du 25/11 non jouée par erreur ; séances du 26 au 30/11 livrées en bloc le 1/12) | | | | manque |
-| 1/12 | n° 135 | Ironi Tibériade – Hapoel Ramat Gan 12 @1,26 · Coventry – Ipswich 12 @1,33 · Maccabi Petah Tikva – Hapoel Petah Tikva 12 @1,26 | 2,11 | 40 % | 2 000 F | en cours |
+| 1/12 | n° 135 | Ironi Tibériade – Hapoel Ramat Gan 12 @1,26 · Coventry – Ipswich 12 @1,33 · Maccabi Petah Tikva – Hapoel Petah Tikva 12 @1,26 | 2,11 | 40 % | 2 000 F | **perdu** (−2 000 F) : Ironi 1-0 gagnée, Coventry – Ipswich en cours, **Maccabi Petah Tikva – Hapoel Petah Tikva 1-1 perdue** (un nul fait perdre une double chance 12). Réglé 8 min après la fin du match |
 
-Bilan : 1 coupon réglé sur 1, gagné. Rien à conclure avant environ 100 coupons.
+Bilan : 2 coupons réglés, 1 gagné, 1 perdu, **+160 F** sur 4 000 F misés. Rien à conclure avant environ 100 coupons.
+Leçon : une double chance « 12 » (pas de nul) sur un match équilibré reste fragile ; à mesurer sur plus de coupons avant de changer la méthode.
