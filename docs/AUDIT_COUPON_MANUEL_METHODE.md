@@ -27,4 +27,8 @@ Outil : `docs/outils-testeur/coupon-manuel.mjs` (lecture seule de l'API publique
 ## Journal
 | Date | Pari | Sélections | Cote | Chance (marché) | Mise | Résultat |
 |---|---|---|---|---|---|---|
-| 24/11 | n° 133 | Bolton – West Brom double chance 12 @1,26 · Radnicki Niš – Železničar Pančevo 12 @1,30 · Burnley – Birmingham 12 @1,27 | 2,08 | 40 % | 2 000 F | en cours |
+| 24/11 | n° 133 | Bolton – West Brom double chance 12 @1,26 · Radnicki Niš – Železničar Pančevo 12 @1,30 · Burnley – Birmingham 12 @1,27 | 2,08 | 40 % | 2 000 F | **gagné** (+2 160 F) · clôtures 1,26 / 1,29 / 1,28 : 1 égale, 1 battue, 1 moins bonne |
+| 25 → 30/11 | — | pas de coupon (séance du 25/11 non jouée par erreur ; séances du 26 au 30/11 livrées en bloc le 1/12) | | | | manque |
+| 1/12 | n° 135 | Ironi Tibériade – Hapoel Ramat Gan 12 @1,26 · Coventry – Ipswich 12 @1,33 · Maccabi Petah Tikva – Hapoel Petah Tikva 12 @1,26 | 2,11 | 40 % | 2 000 F | en cours |
+
+Bilan : 1 coupon réglé sur 1, gagné. Rien à conclure avant environ 100 coupons.
